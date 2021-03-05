@@ -5,4 +5,4 @@ It should be very easy for the user and not too hard for the administrator.
 # Adding a competition
 Use + New Competition along the top or "DashBoard/Add New"
 
-Enter the competion type. Each competition type is defined by a piece of code. 
+Enter the competion type. Each [[competition type is defined by a piece of code|fred]] 
