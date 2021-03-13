@@ -1,5 +1,5 @@
 # Setting options
-Under "Dashboard/Settings/Store Scores" is an options page. This simply specifies the mimimum and maximum number of competitors in a competition.
+Under "Dashboard/Settings/Store Scores" is an options page which you need admin rights to access. This simply specifies the number of managers and of competitors you can add to a competition before clicking on the update button.
 
 # Adding a competition
 Use + New Competition along the top or "DashBoard/Add New"
@@ -8,7 +8,9 @@ Use + New Competition along the top or "DashBoard/Add New"
 
 * Then enter how many games are to be played in each match - typically one or best of three.
 
-* Finally choose each competitor from the list of club members registered on the web site. The number of possible competitors is defined in the settings options.
+* Then add the manager or managers. As a manager you need to specify both players when recording a result. You may choose to have no manager but add yourself as a manager when you need to record a result for someone and then remove yourself again. The number of managers to add before using the update button is defined in the settings options.
+
+* Finally choose each competitor from the list of club members registered on the web site. The number of competitors to add before using the update button is defined in the settings options.
 
 It should be noted that if there are two blocks and a final then this is regarded as three distinct competitions with the two blocks having perhaps six or seven competitors and the final having four. The organiser must assign people to the correct competitions.
 
